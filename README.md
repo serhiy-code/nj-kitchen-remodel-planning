@@ -1,0 +1,61 @@
+# NJ Kitchen Remodel Planning Checklist (Morris County, 2027)
+
+A free, practical checklist for New Jersey homeowners planning a kitchen remodel in Morristown, Madison, Chatham, Florham Park, Mendham, Harding, Bernardsville, Basking Ridge, Summit, Short Hills, Livingston, Montville, Mountain Lakes and nearby towns.
+
+Maintained by **[Best Carpenters Group](https://bestcarpenters.net/kitchen-remodeling-north-jersey)**, a licensed and insured general contractor in Cedar Knolls, NJ (15+ years, 500+ completed projects, $20M+ of completed work).
+240 Cedar Knolls Road Suite 100, Cedar Knolls NJ 07927 · Office (973) 604-8924
+
+No prices are listed on purpose: a real number depends on your house and your selections. For a ballpark, use the free [instant estimate tool](https://estimates.bestcarpenters.net/).
+
+---
+
+## 1. Before you call contractors
+- [ ] Decide whether the layout stays (sink, range, fridge in place) or changes. Moving plumbing, gas or walls is the biggest single scope driver.
+- [ ] List must-haves vs nice-to-haves (island, pantry, induction, hood vented outside).
+- [ ] Note the age of the house. Older homes often hide outdated wiring, old galvanized or cast-iron plumbing, or framing issues behind the walls.
+- [ ] Decide who buys cabinets and appliances (you or the contractor).
+
+## 2. Check the contractor
+New Jersey rules, per the NJ Division of Consumer Affairs [Home Improvement Contractor FAQ](https://www.njconsumeraffairs.gov/hic/Pages/FAQ.aspx):
+- [ ] Contractor is registered as a Home Improvement Contractor; the registration number should appear on ads, business cards, vehicles and documents.
+- [ ] Registration requires commercial general liability insurance of at least $500,000 per occurrence and workers' compensation unless exempt. Ask for certificates.
+- [ ] Home improvement jobs over $500 need a written contract.
+
+## 3. Compare proposals line by line
+- [ ] Demolition, disposal and dust protection
+- [ ] Layout changes and any engineering
+- [ ] Plumbing, electrical (panel capacity), gas and ventilation
+- [ ] Walls, insulation, drywall and how hidden conditions are priced (allowance or change order)
+- [ ] Cabinet supply vs installation, countertops (template, cutouts), tile allowance, flooring
+- [ ] Permits: who pulls them and whether fees are included
+- [ ] Payment schedule tied to milestones, written change orders, start and completion dates
+
+A ready-made comparison table: [Kitchen Scope & Cost Factors 2027 (Google Sheet)](https://docs.google.com/spreadsheets/d/11a5PVxd_i-5yECxj78YkDDBCklhmH9DWKKp9_p6KwLI/edit?gid=1336659909#gid=1336659909)
+
+## 4. Permits and inspections
+Under the NJ Uniform Construction Code, permits are issued by your municipal construction office. Plumbing, electrical, gas and structural work generally needs a permit and rough/final inspections. See the [NJ DCA Division of Codes and Standards](https://www.nj.gov/dca/codes/) and confirm with your town.
+
+## 5. Typical sequence
+1. Design and selections (lock them before demo)
+2. Permit application
+3. Cabinet and material ordering (lead times)
+4. Demolition and rough-in (plumbing, electrical, gas)
+5. Rough inspections
+6. Insulation, drywall
+7. Cabinets, countertop template and install, backsplash
+8. Final inspections and punch list
+
+## 6. Living through it
+- [ ] Set up a temporary kitchen (microwave, fridge, coffee)
+- [ ] Ask how dust is contained and how the site is cleaned daily
+
+---
+
+### More free guides
+- [Kitchen remodeling in North Jersey](https://bestcarpenters.net/kitchen-remodeling-north-jersey)
+- [Bathroom renovation in North Jersey](https://bestcarpenters.net/bathroom-renovation-north-jersey)
+- [Morris County remodeling cost guide](https://bestcarpenters.net/morris-county-remodeling-cost)
+- [Why Best Carpenters Group](https://bestcarpenters.net/why-best-carpenters)
+- [Free consultation](https://bestcarpenters.net/free-consultation)
+
+*This checklist is general information, not legal advice. Confirm permit requirements with your municipal construction office.*
