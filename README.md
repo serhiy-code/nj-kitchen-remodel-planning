@@ -63,3 +63,16 @@ Under the NJ Uniform Construction Code, permits are issued by your municipal con
 ### Town planning guides (2027)
 - [Morristown NJ kitchen and bathroom remodel planning questions](https://serhiy-code.github.io/nj-kitchen-remodel-planning/morristown-kitchen-bathroom-remodel-planning/)
 - [Summit and Chatham NJ kitchen and bathroom remodel planning](https://serhiy-code.github.io/nj-kitchen-remodel-planning/summit-chatham-kitchen-bathroom-remodel-planning/)
+
+### Free 2027 planning decks (Gamma)
+- [Kitchen remodel cost in Morristown NJ 2027](https://gamma.app/docs/Kitchen-Remodel-Cost-in-Morristown-NJ-2027-What-Actually-Sets-You-09knli6bjblurc8)
+- [Bathroom remodel cost factors in Morris County NJ 2027](https://gamma.app/docs/Bathroom-Remodel-Cost-Factors-in-Morris-County-NJ-2027-php7t5i2v8dxrhf)
+- [Kitchen remodel planning in Morris County NJ for 2027](https://gamma.app/docs/Kitchen-remodel-planning-in-Morris-County-NJ-for-2027-lfo1o10xum47phv)
+- [How to check a New Jersey remodeling contractor's registration and insurance](https://gamma.app/docs/How-to-Check-a-New-Jersey-Remodeling-Contractors-Registration-and-iqgcxufar5clxej)
+- [Kitchen Scope and Cost Factors 2027 (Google Sheet)](https://docs.google.com/spreadsheets/d/11a5PVxd_i-5yECxj78YkDDBCklhmH9DWKKp9_p6KwLI/edit?gid=1336659909#gid=1336659909)
+
+
+
+
+
+
