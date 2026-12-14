@@ -63,3 +63,7 @@ Under the NJ Uniform Construction Code, permits are issued by your municipal con
 - [Free consultation](https://bestcarpenters.net/free-consultation)
 
 *This checklist is general information, not legal advice. Confirm permit requirements with your municipal construction office.*
+
+### Town planning guides (2027)
+- [Morristown NJ kitchen and bathroom remodel planning questions](https://serhiy-code.github.io/nj-kitchen-remodel-planning/morristown-kitchen-bathroom-remodel-planning/)
+- [Summit and Chatham NJ kitchen and bathroom remodel planning](https://serhiy-code.github.io/nj-kitchen-remodel-planning/summit-chatham-kitchen-bathroom-remodel-planning/)
