@@ -30,17 +30,19 @@ Confirm the contractor is registered as a New Jersey Home Improvement Contractor
 ## What is the next step?
 A free in-home consultation lets a contractor see the space, talk through your goals and give you a written price. Call Best Carpenters Group at (973) 604-8924.
 
-See also: [Summit and Chatham kitchen and bathroom remodel planning](https://serhiy-code.github.io/nj-kitchen-remodel-planning/summit-chatham-kitchen-bathroom-remodel-planning/)
+See also: [Summit and Chatham kitchen and bathroom remodel planning](https://serhiy-code.github.io/nj-kitchen-remodel-planning/summit-chatham-kitchen-bathroom-remodel-planning/) · [Northern NJ bathroom remodeling guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/northern-nj-bathroom-remodeling-guide/) · [Northern NJ water and fire damage restoration guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/northern-nj-water-fire-damage-restoration-guide/)
 
 ---
 
 ### More free guides
 - [NJ Kitchen Remodel Planning Checklist](https://serhiy-code.github.io/nj-kitchen-remodel-planning/)
+- [Northern NJ bathroom remodeling guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/northern-nj-bathroom-remodeling-guide/)
+- [Northern NJ water and fire damage restoration guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/northern-nj-water-fire-damage-restoration-guide/)
 - [Kitchen remodeling in North Jersey](https://bestcarpenters.net/kitchen-remodeling-north-jersey)
 - [Bathroom renovation in North Jersey](https://bestcarpenters.net/bathroom-renovation-north-jersey)
 - [Free in-home consultation](https://bestcarpenters.net/free-consultation)
 
 **Best Carpenters Group**, a licensed NJ contractor (HIC 13VH05981700), founded 2010, 15+ years, 500+ projects.
-240 Cedar Knolls Road Suite 100, Cedar Knolls NJ 07927 · Office (973) 604-8924
+240 Cedar Knolls Rd Suite 100, Cedar Knolls, NJ 07927 · (973) 604-8924 · [https://bestcarpenters.net](https://bestcarpenters.net)
 
 *General planning information, not legal advice. Confirm permit and historic-district requirements with your municipal construction office and planning board.*

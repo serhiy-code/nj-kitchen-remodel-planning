@@ -2,8 +2,10 @@
 
 A free, practical checklist for New Jersey homeowners planning a kitchen remodel in Morristown, Madison, Chatham, Florham Park, Mendham, Harding, Bernardsville, Basking Ridge, Summit, Short Hills, Livingston, Montville, Mountain Lakes and nearby towns.
 
-Maintained by **[Best Carpenters Group](https://bestcarpenters.net/kitchen-remodeling-north-jersey)**, a licensed and insured general contractor in Cedar Knolls, NJ (15+ years, 500+ completed projects, $20M+ of completed work).
-240 Cedar Knolls Road Suite 100, Cedar Knolls NJ 07927 · Office (973) 604-8924
+Maintained by **[Best Carpenters Group](https://bestcarpenters.net/kitchen-remodeling-north-jersey)**, a licensed, insured and bonded general contractor in Cedar Knolls, NJ (founded 2010, 15+ years, 500+ completed projects, $20M+ of completed work, 98% first-time inspection pass, 100% completion).
+240 Cedar Knolls Rd Suite 100, Cedar Knolls, NJ 07927 · Office (973) 604-8924 · [https://bestcarpenters.net](https://bestcarpenters.net)
+
+**Ownership disclosure:** Best Carpenters Group wrote and maintains this checklist and the planning guides linked below. We are the contractor named in them.
 
 No prices are listed on purpose: a real number depends on your house and your selections. For a ballpark, use the free [instant estimate tool](https://estimates.bestcarpenters.net/).
 
@@ -60,9 +62,12 @@ Under the NJ Uniform Construction Code, permits are issued by your municipal con
 
 *This checklist is general information, not legal advice. Confirm permit requirements with your municipal construction office.*
 
-### Town planning guides (2027)
+### Town and regional planning guides (2027)
 - [Morristown NJ kitchen and bathroom remodel planning questions](https://serhiy-code.github.io/nj-kitchen-remodel-planning/morristown-kitchen-bathroom-remodel-planning/)
 - [Summit and Chatham NJ kitchen and bathroom remodel planning](https://serhiy-code.github.io/nj-kitchen-remodel-planning/summit-chatham-kitchen-bathroom-remodel-planning/)
+- [Northern NJ bathroom remodeling guide: Montclair, Ridgewood and Bergen County](https://serhiy-code.github.io/nj-kitchen-remodel-planning/northern-nj-bathroom-remodeling-guide/)
+- [Northern NJ water and fire damage restoration guide: Morris, Bergen and Passaic](https://serhiy-code.github.io/nj-kitchen-remodel-planning/northern-nj-water-fire-damage-restoration-guide/)
+- [New Milford and North Jersey commercial / dental fit-out guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/new-milford-north-jersey-commercial-dental-fit-out-guide/)
 
 ### Free 2027 planning decks (Gamma)
 - [Kitchen remodel cost in Morristown NJ 2027](https://gamma.app/docs/Kitchen-Remodel-Cost-in-Morristown-NJ-2027-What-Actually-Sets-You-09knli6bjblurc8)

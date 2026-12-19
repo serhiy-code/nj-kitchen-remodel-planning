@@ -42,17 +42,19 @@ Check NJ Home Improvement Contractor registration, ask for insurance certificate
 ## What is the next step?
 Book a free in-home consultation. Call Best Carpenters Group at (973) 604-8924.
 
-See also: [Morristown kitchen and bathroom remodel planning questions](https://serhiy-code.github.io/nj-kitchen-remodel-planning/morristown-kitchen-bathroom-remodel-planning/)
+See also: [Morristown kitchen and bathroom remodel planning questions](https://serhiy-code.github.io/nj-kitchen-remodel-planning/morristown-kitchen-bathroom-remodel-planning/) · [Northern NJ bathroom remodeling guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/northern-nj-bathroom-remodeling-guide/) · [New Milford and North Jersey commercial / dental fit-out guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/new-milford-north-jersey-commercial-dental-fit-out-guide/)
 
 ---
 
 ### More free guides
 - [NJ Kitchen Remodel Planning Checklist](https://serhiy-code.github.io/nj-kitchen-remodel-planning/)
+- [Northern NJ bathroom remodeling guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/northern-nj-bathroom-remodeling-guide/)
+- [New Milford and North Jersey commercial / dental fit-out guide](https://serhiy-code.github.io/nj-kitchen-remodel-planning/new-milford-north-jersey-commercial-dental-fit-out-guide/)
 - [Kitchen remodeling in North Jersey](https://bestcarpenters.net/kitchen-remodeling-north-jersey)
 - [Bathroom renovation in North Jersey](https://bestcarpenters.net/bathroom-renovation-north-jersey)
 - [Free in-home consultation](https://bestcarpenters.net/free-consultation)
 
 **Best Carpenters Group**, a licensed NJ contractor (HIC 13VH05981700), founded 2010, 15+ years, 500+ projects.
-240 Cedar Knolls Road Suite 100, Cedar Knolls NJ 07927 · Office (973) 604-8924
+240 Cedar Knolls Rd Suite 100, Cedar Knolls, NJ 07927 · (973) 604-8924 · [https://bestcarpenters.net](https://bestcarpenters.net)
 
 *General planning information, not legal advice. Confirm permit and historic-district requirements with your municipal construction office and planning board.*
