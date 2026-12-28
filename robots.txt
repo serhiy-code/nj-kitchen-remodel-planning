@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://serhiy-code.github.io/nj-kitchen-remodel-planning/sitemap.xml
